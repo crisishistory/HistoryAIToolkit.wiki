@@ -1,7 +1,9 @@
-# Environment
+## Setup Environment
 It is assumed that you will be running [Whisper.cpp](https://github.com/ggerganov/whisper.cpp) from a GitHub Codespace, following the "Quick Start instructions"
 
 Codespaces are an Ubuntu environment, and so to be able to use [FFmpeg](https://ffmpeg.org/), in order to convert audio files into 16 bit WAV files, which is the format that Whisper is expecting, you'll need to first run some Linux commands in your Codespace. 
+
+## Installing FFmpeg
 
 - Firstly, run `sudo apt update`, which will update all of the Ubuntu system packages you will need
 - Second, run `sudo apt install ffmpeg`
